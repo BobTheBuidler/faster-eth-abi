@@ -1,5 +1,5 @@
 cchecksum>=0.5.1,<0.6
-faster-eth-utils==5.3.30
+faster-eth-utils==5.3.31
 eth-abi==5.2.0
 eth-typing==5.2.1
 mypy_extensions==1.1.0
