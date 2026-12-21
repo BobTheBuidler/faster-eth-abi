@@ -1,4 +1,4 @@
-cchecksum>=0.5.1,<0.6
+cchecksum>=0.6,<0.7
 faster-eth-utils==5.3.31
 eth-abi==5.2.0
 eth-typing==5.2.1
